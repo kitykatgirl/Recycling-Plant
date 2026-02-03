@@ -37,10 +37,6 @@ public class Produkt {
 
     @Override
     public String toString() {
-        return "Produkt{" +
-                "nazwa='" + nazwa + '\'' +
-                ", czykupiony=" + czykupiony +
-                ", cena=" + cena +
-                '}';
+        return nazwa + " | " + cena + "zł" + "   debug czy kupiony: " + czykupiony;
     }
 }
